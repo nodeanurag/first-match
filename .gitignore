@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.py[cod]
+.numba_cache/
+keys_v1/
+keys_v2/
+poses/
+keys_*_sheet.jpg
+.DS_Store
+Thumbs.db
